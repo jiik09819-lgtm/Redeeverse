@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f1a;
+  color: #ffffff;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1e3cff, #00e5ff);
+  border-radius: 0 0 20px 20px;
+}
+
+.redeem-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  background: #000;
+  color: #00e5ff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  display: grid;
+  gap: 15px;
+}
+
+.card {
+  background: #141a2e;
+  border-left: 5px solid #00e5ff;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.active { background: #00ff88; color: #000; }
+.expired { background: #ff3b3b; }
+
+.owner-panel {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.95);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.owner-panel input,
+.owner-panel select,
+.owner-panel button {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 10px;
+  border: none;
+}
+
+.close-btn {
+  background: #ff3b3b;
+  color: #fff;
+}

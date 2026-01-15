@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redeeverse | FC Mobile Redeem Codes</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Redeeverse is the universe of FC Mobile redeem codes. Get the latest active codes with rewards and release dates.">
+  <meta name="keywords" content="FC Mobile Redeem Codes, Redeeverse, EA FC Mobile">
+  <meta name="author" content="Redeeverse">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <h1>🌌 Redeeverse</h1>
+  <p>The Universe of FC Mobile Redeem Codes</p>
+
+  <a class="redeem-link" href="https://redeem.fcm.ea.com/" target="_blank">
+    Go to Official FC Mobile Redeem Site
+  </a>
+</header>
+
+<main id="codesContainer"></main>
+
+<!-- Owner Panel -->
+<div id="ownerPanel" class="owner-panel">
+  <h2>Redeeverse Admin Portal</h2>
+
+  <input type="text" id="codeName" placeholder="Redeem Code">
+  <input type="date" id="codeDate">
+  <input type="text" id="codePack" placeholder="Reward / Pack Info">
+
+  <select id="codeStatus">
+    <option value="active">Active</option>
+    <option value="expired">Expired</option>
+  </select>
+
+  <button onclick="addCode()">Publish Code</button>
+
+  <hr>
+  <div id="adminList"></div>
+
+  <button class="close-btn" onclick="closeOwner()">Close Panel</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
